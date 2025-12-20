@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@layer components {
+  .sidebar-icon {
+    @apply relative flex items-center justify-center h-12 w-12 mt-2 mb-2 mx-auto bg-gray-800 text-green-500 hover:bg-green-600 hover:text-white rounded-3xl hover:rounded-xl transition-all duration-300 ease-linear cursor-pointer shadow-lg;
+  }
+
+  .sidebar-tooltip {
+    @apply absolute w-auto p-2 m-2 min-w-max left-14 rounded-md shadow-md text-white bg-gray-900 text-xs font-bold transition-all duration-100 scale-0 origin-left;
+  }
+
+  .content-container {
+    @apply flex flex-col bg-gray-700 h-screen w-full ml-16 overflow-hidden;
+  }
+
+  .content-list {
+    @apply flex flex-col h-full overflow-y-auto mb-16 p-4 space-y-4;
+  }
+
+  .post {
+    @apply flex flex-row items-center justify-start cursor-pointer hover:bg-gray-600 p-2 rounded-lg transition-all;
+  }
+
+  .avatar-wrapper {
+    @apply m-2;
+  }
+
+  .avatar {
+    @apply w-10 h-10 bg-gray-500 rounded-full;
+  }
+
+  .post-content {
+    @apply flex flex-col ml-2;
+  }
+
+  .post-owner {
+    @apply font-bold text-gray-200 mr-2;
+  }
+
+  .timestamp {
+    @apply ml-2 text-xs text-gray-400 font-normal;
+  }
+
+  .post-text {
+    @apply text-gray-300;
+  }
+
+  .top-navigation {
+    @apply flex items-center justify-between bg-gray-700 h-16 w-full shadow-lg px-4 border-b border-gray-800;
+  }
+
+  .title-text {
+    @apply text-xl text-gray-400 tracking-wider font-bold mr-auto ml-2;
+  }
+}
